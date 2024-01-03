@@ -1,6 +1,6 @@
 # Guidance to Visualized Park Management Software
 
- SP21 ENGR1510J Project 3 (Group)
+UM-SJTU JI SP21 ENGR1510J Project 3 (Group)
 
 ## Contributor(s) of this project:
 
