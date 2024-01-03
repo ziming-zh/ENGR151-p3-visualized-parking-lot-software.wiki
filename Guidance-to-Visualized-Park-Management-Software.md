@@ -1,4 +1,6 @@
-# hgroup16 - Wiki Files for Project 3
+# Guidance to Visualized Park Management Software
+
+ SP21 ENGR1510J Project 3 (Group)
 
 ## Contributor(s) of this project:
 
