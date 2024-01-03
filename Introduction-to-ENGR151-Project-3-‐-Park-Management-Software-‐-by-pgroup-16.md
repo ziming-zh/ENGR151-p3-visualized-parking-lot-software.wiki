@@ -96,7 +96,7 @@ Functions dealing with car_detection fail to function properly sometimes, which 
 
 ### Hierarchy of Basic Class for this program (expanded from multiple perspective)
 
-![BS](https://focs.ji.sjtu.edu.cn/git/ENGR151-21/pgroup-16/wiki/raw/img/BS.jpg)
+![BS](https://github.com/ziming-zh/ENGR151-p3-visualized-parking-lot/wiki/raw/img/BS.jpg)
 
 
 
